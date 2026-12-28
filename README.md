@@ -1,0 +1,2 @@
+# Introduction-to-TensorFlow-for-Artificial-Intelligence-Machine-Learning-and-Deep-Learning
+Curso TensorFlow (ML/DL): evolución desde redes convolucionales básicas hacia imágenes complejas reales, evaluando limitaciones del modelo binario, aplicando preprocesamiento con Keras ImageDataGenerator y entrenando redes multicapa para clasificación binaria en escenarios prácticos; ideal para adquirir criterio técnico.
